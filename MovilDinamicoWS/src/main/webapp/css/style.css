@@ -1,0 +1,46 @@
+/* limita ancho del formulario para mejor lectura */
+.form-wrapper { max-width: 720px; }
+
+/* Hace que el avatar sea claramente clickeable */
+.avatar-link img { cursor: pointer; }
+
+.perfil-link {
+	transition: all 0.2s ease;
+}
+
+.perfil-link:hover {
+	opacity: 1;
+}
+
+.perfil-link:hover .rounded-circle {
+	box-shadow: 0 0 0 4px rgba(13, 110, 253, 1);
+	transform: scale(1.05);
+}
+
+.perfil-link:hover span {
+	color: #0d6efd !important;
+}
+
+
+
+.dropdown-toggle::after {
+    display: none;
+}
+
+
+.dropdown-toggle.btn {
+    background: none;
+    border: none;
+    box-shadow: none;
+    padding: 0;
+}
+
+/* Contenedor de barras: asegura que los spans no se vean afectados por line-height o inline */
+.dropdown-toggle.btn .bar {
+    display: block;        /* bloque para ancho completo */
+    width: 25px;           /* mismo ancho para todas */
+    height: 3px;           /* altura igual para todas */
+    margin: 4px 0;         /* separación uniforme */
+    background-color: white;
+    box-sizing: border-box; /* asegura que padding/margin no afecte el ancho */
+}

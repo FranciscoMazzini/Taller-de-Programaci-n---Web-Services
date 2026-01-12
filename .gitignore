@@ -1,0 +1,25 @@
+# === Eclipse / IDE ===
+.classpath
+.project
+.settings/
+.metadata/
+.checkstyle
+.pmd
+
+# === Build / Compilados ===
+bin/
+build/
+target/
+*.class
+
+# === IDEs ===
+.idea/
+.vscode/
+
+# === Sistema operativo ===
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# === Herramientas de calidad de código ===
+NavegadorDinamico/.checkstyle

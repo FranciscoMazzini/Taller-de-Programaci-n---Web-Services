@@ -1,0 +1,6 @@
+/* limita ancho del formulario para mejor lectura */
+.form-wrapper { max-width: 720px; }
+
+/* Hace que el avatar sea claramente clickeable */
+.avatar-link img { cursor: pointer; }
+
